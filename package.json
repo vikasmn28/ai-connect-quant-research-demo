@@ -1,0 +1,36 @@
+{
+  "name": "ai-connect-quant-research-demo",
+  "version": "1.0.0",
+  "description": "A small synthetic quant research chat demo built with TensorPass AI Connect and MCP.",
+  "main": "index.js",
+  "scripts": {
+    "test": "tsx --test src/analytics.test.ts",
+    "start": "tsx src/http-server.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vikasmn28/ai-connect-quant-research-demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/vikasmn28/ai-connect-quant-research-demo/issues"
+  },
+  "homepage": "https://github.com/vikasmn28/ai-connect-quant-research-demo#readme",
+  "dependencies": {
+    "@modelcontextprotocol/node": "^2.1.2",
+    "@modelcontextprotocol/server": "^2.5.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
