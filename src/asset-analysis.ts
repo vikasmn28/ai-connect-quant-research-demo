@@ -35,3 +35,13 @@ export async function analyzeAsset(ticker: Ticker) {
     maxDrawdown: calculateMaxDrawdown(prices),
   };
 }
+
+export async function compareAssets(tickers: Ticker[]) {
+  const uniqueTickers = [...new Set(tickers)];
+
+  if (uniqueTickers.length < 2) {
+    throw new Error("Choose at least two different assets to compare.");
+  }
+
+  return Promise.all(uniqueTickers.map((ticker) => analyzeAsset(ticker)));
+}

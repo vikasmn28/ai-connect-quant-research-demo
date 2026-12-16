@@ -11,6 +11,7 @@ Ask the chat to analyze a supported stock or ETF. The MCP tools read local histo
 - List the assets available in the demo.
 - Use historical daily price data from 2000 through 2015.
 - Chat through TensorPass AI Connect and your connected AI Wallet account.
+- Compare two to five supported stocks or ETFs using the same metrics.
 
 ## How it works
 
