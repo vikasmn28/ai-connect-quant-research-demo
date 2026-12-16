@@ -4,7 +4,7 @@
   "description": "A small synthetic quant research chat demo built with TensorPass AI Connect and MCP.",
   "main": "index.js",
   "scripts": {
-    "test": "tsx --test src/analytics.test.ts",
+    "test": "tsx --test src/analytics.test.ts src/asset-analysis.test.ts",
     "start": "tsx src/http-server.ts",
     "typecheck": "tsc --noEmit"
   },
