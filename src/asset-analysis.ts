@@ -30,7 +30,7 @@ export async function analyzeAsset(ticker: Ticker) {
     observations: prices.length,
     startDate: first.date,
     endDate: last.date,
-    totalReturn: calculateTotalReturn(prices),
+    adjustedTotalReturn: calculateTotalReturn(prices),
     annualizedVolatility: annualizedVolatility(returns),
     maxDrawdown: calculateMaxDrawdown(prices),
   };

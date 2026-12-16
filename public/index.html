@@ -34,12 +34,14 @@
       This demo provides historical analysis, not investment advice.
     </p>
 
+     
     <aiconnect-chat
-      variant="inline"
-      heading="Ask about historical stock data"
-      mcp="http://localhost:3000/mcp"
-      system="You are a quantitative research assistant. Use analyze_asset for questions about a supported ticker. Use list_assets when asked which stocks or ETFs this demo supports. Explain total price return, annualized volatility, and maximum drawdown in plain language. Maximum drawdown is the largest fall from a previous price peak to a later low. Only report metrics returned by the tools; do not invent values. The historical data covers 2000 through 2015. Do not present historical metrics as predictions or investment advice."      system="You are a quantitative research assistant. Use the analyze_asset tool for questions about supported tickers. Explain total price return, annualized volatility, and maximum drawdown in plain language. Maximum drawdown is the largest fall from a previous price peak to a later low. Only report metrics returned by the tool; do not invent values. The historical data covers 2000 through 2015. Do not present historical metrics as predictions or investment advice."      suggestions='["Analyze AAPL from 2000 to 2015", "Explain the volatility of MSFT", "Analyze SPY"]'
-      tool-labels='{"analyze_asset":"Analyzing historical stock data","list_assets":"Listing supported assets"}'        tool-labels='{"analyze_asset":"Analyzing historical stock data"}'
+        variant="inline"
+        heading="Ask about historical stock data"
+        mcp="http://localhost:3000/mcp"
+        system="You are a quantitative research assistant. Use the analyze_asset tool for questions about supported tickers. Use the list_assets tool when asked which stocks or ETFs this demo supports. Explain adjusted total return, annualized volatility, and maximum drawdown in plain language. Maximum drawdown is the largest fall from a previous price peak to a later low. The dataset's closing prices are adjusted for dividends and splits, so do not describe adjusted total return as raw share-price movement. Only report metrics returned by the tools; do not invent values. The historical data covers 2000 through 2015. Do not present historical metrics as predictions or investment advice."
+        suggestions='["Analyze AAPL from 2000 to 2015", "Explain the volatility of MSFT", "Analyze SPY"]'
+        tool-labels='{"analyze_asset":"Analyzing historical stock data","list_assets":"Listing supported assets"}'
     ></aiconnect-chat>
   </body>
 </html>
